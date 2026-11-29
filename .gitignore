@@ -1,0 +1,44 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and runtime outputs
+logs/
+*.log
+
+# Large generated data and experiment artifacts
+all_factors_preprocessed/
+backtest_factor/
+deepseek_structured_backtest_results/
+enhanced_correlation_results/
+gemini_minute_backtest_results/
+high_quality_factors_ic_01/*
+!high_quality_factors_ic_01/README.md
+preprocessed_factor/
+quick_batch_ic_test/
+optimizer/
+unified_factor_kb/
+
+# Temporary and local config
+.env
+*.csv
+*.zip
+
+# Generated reports and results
+*.json
+*.txt
+!README.md
+!requirements.txt
